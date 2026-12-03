@@ -132,22 +132,18 @@ A curated list of the best open-source AWS cloud monitoring integration software
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global cloud monitoring market is valued at approximately **$4.3B–$4.5B in 2026** (up from ~$3.7B in 2025), while the broader enterprise observability platforms market reaches **$10.4B–$11.9B**. The sector exhibits **moderate concentration with a consolidated top tier**—led by hyperscalers (AWS, Azure, GCP) and major platforms (Datadog, Cisco/Splunk, Dynatrace, New Relic)—while remaining **fragmented at the specialized edge** with niche FinOps, data observability, and OpenTelemetry-native tools.
 
-* [Datadog AWS Integration](https://datadoghq.com) - Turnkey cloud observability integration ingesting metrics, logs, Lambda traces, EventBridge events, and Cloud Cost Management across 90+ AWS services with Watchdog AI.
-
-* [Amazon CloudWatch & AWS X-Ray](https://amazon.com) - Native AWS observability and monitoring service collecting metrics, logs, distributed traces, synthetic canaries, and ML anomaly detection across AWS infrastructure.
-
-* [New Relic AWS Integration](https://newrelic.com) - Cloud observability integration syncing AWS CloudWatch Metric Streams, Lambda telemetry, EKS metrics, and New Relic AI diagnostics in real time.
-
-* [Dynatrace AWS Monitoring](https://dynatrace.com) - AI-powered AWS observability platform combining OneAgent instrumentation, CloudWatch metric streaming, Smartscape topology, and Davis AI root-cause analysis.
-
-* [Grafana Cloud AWS Observability](https://grafana.comsolutions/aws/) - Managed observability solution featuring turnkey AWS dashboards, CloudWatch metric streaming, cost optimization controls, and Grafana Assistant AI.
-
-* [Splunk Observability Cloud & Splunk App for AWS](https://splunk.com) - Enterprise monitoring and security analytics suite ingesting AWS CloudWatch, CloudTrail, VPC Flow Logs, and Kinesis Firehose streams at scale.
-
-* [Sumo Logic AWS Observability](https://sumologic.com) - Cloud-native log management and observability solution delivering pre-built apps and hierarchical dashboards for EC2, ECS, EKS, RDS, Lambda, and CloudTrail.
-
-* [LogicMonitor AWS Monitoring](https://logicmonitor.com) - Hybrid observability platform providing automated AWS resource discovery, CloudWatch metric ingestion, topology mapping, and Edwin AI alert correlation.
-
-* [CloudZero](https://cloudzero.com) - Cloud cost intelligence and FinOps platform mapping AWS spend directly to engineering teams, products, features, and Kubernetes workloads with anomaly alerts.
+| Platform | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Amazon CloudWatch & AWS X-Ray](https://amazon.com) | Native AWS observability and monitoring service collecting metrics, logs, distributed traces, synthetic canaries, and ML anomaly detection across AWS infrastructure. | $0.30/custom metric/month & $0.50/GB log ingestion (pay-as-you-go, no platform fee) | Permanent free tier: 10 custom metrics, 10 alarms, 5 GB log ingestion/storage, 1M API requests, 3 dashboards/month | ~$100B+ AWS annual revenue (Amazon market cap ~$2T+) |
+| [Datadog AWS Integration](https://datadoghq.com) | Turnkey cloud observability integration ingesting metrics, logs, Lambda traces, EventBridge events, and Cloud Cost Management across 90+ AWS services with Watchdog AI. | $15/host/month (Infrastructure Pro, billed annually; $18 on-demand) | Permanent free tier: up to 5 hosts, 1-day metric retention, 100 custom metrics | ~$40B–$50B+ market cap; ~$4.3B ARR (2026) |
+| [Splunk Observability Cloud & Splunk App for AWS](https://splunk.com) | Enterprise monitoring and security analytics suite ingesting AWS CloudWatch, CloudTrail, VPC Flow Logs, and Kinesis Firehose streams at scale. | $15/host/month (Infrastructure Monitoring, billed annually; $60/host APM + Infra) | Permanent Free Edition: up to 15 hosts with core observability features (no time limit) | $28B acquisition by Cisco; ~$3.9B–$4.2B ARR |
+| [Dynatrace AWS Monitoring](https://dynatrace.com) | AI-powered AWS observability platform combining OneAgent instrumentation, CloudWatch metric streaming, Smartscape topology, and Davis AI root-cause analysis. | ~$0.04/host-hour (~$29/host/month for Infrastructure Monitoring) | 15-day free trial (no permanent free tier) | ~$11.5B–$13.6B enterprise value; ~$2.02B FY26 revenue |
+| [Grafana Cloud AWS Observability](https://grafana.comsolutions/aws/) | Managed observability solution featuring turnkey AWS dashboards, CloudWatch metric streaming, cost optimization controls, and Grafana Assistant AI. | $19/month platform fee + usage (Pro tier) | Permanent free tier: 10,000 active metric series, 50 GB each of logs/traces/profiles/month, 14-day retention, 3 active users | $9B valuation (Series E, 2026); ~$400M–$600M ARR |
+| [New Relic AWS Integration](https://newrelic.com) | Cloud observability integration syncing AWS CloudWatch Metric Streams, Lambda telemetry, EKS metrics, and New Relic AI diagnostics in real time. | $10/month (1st full platform user, Standard Edition) + $0.40/GB ingest overage | Permanent free tier: 100 GB/month data ingest, 1 full platform user, unlimited basic users, 8-day retention | $6.5B PE buyout valuation; ~$1.0B annual revenue |
+| [LogicMonitor AWS Monitoring](https://logicmonitor.com) | Hybrid observability platform providing automated AWS resource discovery, CloudWatch metric ingestion, topology mapping, and Edwin AI alert correlation. | $16/hybrid unit/month (LM Essentials; $27/unit LM Advanced) | 15-day free trial across all plan tiers (no permanent free tier) | ~$2.4B valuation; ~$200M+ estimated annual revenue |
+| [Sumo Logic AWS Observability](https://sumologic.com) | Cloud-native log management and observability solution delivering pre-built apps and hierarchical dashboards for EC2, ECS, EKS, RDS, Lambda, and CloudTrail. | ~$2.00–$3.14/TB scanned (Cloud Flex credit-based model) | Permanent free tier: 500 MB/day, 3 users, 4–7 days retention (plus 30-day trial up to 1 GB/day, 20 users) | $1.7B PE buyout valuation; ~$300M annual revenue |
+| [CloudZero](https://cloudzero.com) | Cloud cost intelligence and FinOps platform mapping AWS spend directly to engineering teams, products, features, and Kubernetes workloads with anomaly alerts. | $19/month per $1K of monitored cloud spend (~1.9% of monitored AWS spend) | 30-to-60 day guided PoC/pilot for qualified buyers (no permanent free tier) | $118M total funding ($56M Series C; valuation undisclosed) |
