@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow2)" />
+
+  <!-- Animated Background Telemetry Waveforms (kept subtle & behind text) -->
+  <g opacity="0.28">
+    <path d="M0,250 Q150,210 300,245 T600,230 T900,255 T1200,220" fill="none" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,250 Q150,210 300,245 T600,230 T900,255 T1200,220;
+                M0,235 Q150,265 300,225 T600,250 T900,220 T1200,245;
+                M0,250 Q150,210 300,245 T600,230 T900,255 T1200,220" />
+    </path>
+    <path d="M0,275 Q200,245 400,275 T800,255 T1200,270" fill="none" stroke="#f97316" stroke-width="2">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,275 Q200,245 400,275 T800,255 T1200,270;
+                M0,260 Q200,290 400,255 T800,280 T1200,255;
+                M0,275 Q200,245 400,275 T800,255 T1200,270" />
+    </path>
+  </g>
+
+  <!-- Animated Pulsing Nodes on Perimeter -->
+  <g opacity="0.7">
+    <circle cx="95" cy="70" r="4" fill="#f97316">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="75" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="3;6;3" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="250" r="3.5" fill="#a855f7">
+      <animate attributeName="r" values="2.5;5;2.5" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Text & Badges (Guaranteed on top) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Top Pill -->
+    <rect x="435" y="42" width="330" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+    <text x="600" y="61" fill="#38bdf8" font-size="13" font-weight="600" letter-spacing="1.2">
+      CURATED AWS OBSERVABILITY &amp; FINOPS
+    </text>
+
+    <!-- Main Title -->
+    <text x="600" y="132" fill="#ffffff" font-size="42" font-weight="800" letter-spacing="-0.5">
+      Awesome AWS Cloud Monitoring
+    </text>
+    <rect x="340" y="148" width="520" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Subtitle -->
+    <text x="600" y="186" fill="#cbd5e1" font-size="19" font-weight="400">
+      Open-Source Exporters, OpenTelemetry Collectors, Full-Stack APM, FinOps &amp; SaaS Platforms
+    </text>
+
+    <!-- Bottom Feature Pills -->
+    <g font-size="13" font-weight="600">
+      <rect x="195" y="220" width="165" height="32" rx="8" fill="#0f172a" stroke="#f97316" stroke-width="1.2" />
+      <text x="277" y="241" fill="#fdba74">CloudWatch &amp; OTel</text>
+
+      <rect x="380" y="220" width="165" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" />
+      <text x="462" y="241" fill="#7dd3fc">Logs &amp; Traces</text>
+
+      <rect x="565" y="220" width="165" height="32" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1.2" />
+      <text x="647" y="241" fill="#d8b4fe">FinOps &amp; Security</text>
+
+      <rect x="750" y="220" width="165" height="32" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.2" />
+      <text x="832" y="241" fill="#6ee7b7">SaaS Benchmarks</text>
+    </g>
+  </g>
+</svg>
